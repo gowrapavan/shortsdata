@@ -37,15 +37,15 @@
             "tla": "FCP",
             "crest": "https://crests.football-data.org/503.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
-          "won": 11,
+          "won": 12,
           "draw": 0,
           "lost": 0,
-          "points": 33,
-          "goalsFor": 27,
+          "points": 36,
+          "goalsFor": 29,
           "goalsAgainst": 5,
-          "goalDifference": 22
+          "goalDifference": 24
         },
         {
           "position": 2,
@@ -75,15 +75,15 @@
             "tla": "SPO",
             "crest": "https://crests.football-data.org/498.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
           "won": 7,
           "draw": 3,
-          "lost": 1,
+          "lost": 2,
           "points": 24,
           "goalsFor": 24,
-          "goalsAgainst": 11,
-          "goalDifference": 13
+          "goalsAgainst": 13,
+          "goalDifference": 11
         },
         {
           "position": 4,
@@ -107,6 +107,25 @@
         {
           "position": 5,
           "team": {
+            "id": 5533,
+            "name": "Gil Vicente FC",
+            "shortName": "Gil Vicente",
+            "tla": "GIL",
+            "crest": "https://crests.football-data.org/5533.png"
+          },
+          "playedGames": 12,
+          "form": null,
+          "won": 6,
+          "draw": 3,
+          "lost": 3,
+          "points": 21,
+          "goalsFor": 14,
+          "goalsAgainst": 9,
+          "goalDifference": 5
+        },
+        {
+          "position": 6,
+          "team": {
             "id": 712,
             "name": "FC Arouca",
             "shortName": "Arouca",
@@ -124,7 +143,7 @@
           "goalDifference": 5
         },
         {
-          "position": 6,
+          "position": 7,
           "team": {
             "id": 5527,
             "name": "Académico de Viseu FC",
@@ -141,25 +160,6 @@
           "goalsFor": 16,
           "goalsAgainst": 15,
           "goalDifference": 1
-        },
-        {
-          "position": 7,
-          "team": {
-            "id": 5533,
-            "name": "Gil Vicente FC",
-            "shortName": "Gil Vicente",
-            "tla": "GIL",
-            "crest": "https://crests.football-data.org/5533.png"
-          },
-          "playedGames": 11,
-          "form": null,
-          "won": 5,
-          "draw": 3,
-          "lost": 3,
-          "points": 18,
-          "goalsFor": 10,
-          "goalsAgainst": 8,
-          "goalDifference": 2
         },
         {
           "position": 8,
@@ -360,15 +360,15 @@
             "tla": "EST",
             "crest": "https://crests.football-data.org/582.png"
           },
-          "playedGames": 10,
+          "playedGames": 11,
           "form": null,
           "won": 0,
           "draw": 2,
-          "lost": 8,
+          "lost": 9,
           "points": 2,
-          "goalsFor": 5,
-          "goalsAgainst": 19,
-          "goalDifference": -14
+          "goalsFor": 6,
+          "goalsAgainst": 23,
+          "goalDifference": -17
         }
       ]
     }
