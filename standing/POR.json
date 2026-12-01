@@ -56,15 +56,15 @@
             "tla": "BEN",
             "crest": "https://crests.football-data.org/1903.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
-          "won": 9,
+          "won": 10,
           "draw": 1,
           "lost": 1,
-          "points": 28,
-          "goalsFor": 30,
+          "points": 31,
+          "goalsFor": 34,
           "goalsAgainst": 10,
-          "goalDifference": 20
+          "goalDifference": 24
         },
         {
           "position": 3,
@@ -170,14 +170,14 @@
             "tla": "SCB",
             "crest": "https://crests.football-data.org/5613.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
           "won": 5,
-          "draw": 2,
+          "draw": 3,
           "lost": 4,
-          "points": 17,
-          "goalsFor": 13,
-          "goalsAgainst": 11,
+          "points": 18,
+          "goalsFor": 14,
+          "goalsAgainst": 12,
           "goalDifference": 2
         },
         {
@@ -227,15 +227,15 @@
             "tla": "FAM",
             "crest": "https://crests.football-data.org/5531.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
           "won": 3,
           "draw": 4,
-          "lost": 4,
+          "lost": 5,
           "points": 13,
           "goalsFor": 15,
-          "goalsAgainst": 14,
-          "goalDifference": 1
+          "goalsAgainst": 18,
+          "goalDifference": -3
         },
         {
           "position": 12,
@@ -297,6 +297,25 @@
         {
           "position": 15,
           "team": {
+            "id": 6618,
+            "name": "Casa Pia AC",
+            "shortName": "Casa Pia",
+            "tla": "CAS",
+            "crest": "https://crests.football-data.org/6618.png"
+          },
+          "playedGames": 12,
+          "form": null,
+          "won": 2,
+          "draw": 3,
+          "lost": 7,
+          "points": 9,
+          "goalsFor": 7,
+          "goalsAgainst": 21,
+          "goalDifference": -14
+        },
+        {
+          "position": 16,
+          "team": {
             "id": 5575,
             "name": "CS Marítimo",
             "shortName": "Marítimo",
@@ -312,25 +331,6 @@
           "goalsFor": 10,
           "goalsAgainst": 23,
           "goalDifference": -13
-        },
-        {
-          "position": 16,
-          "team": {
-            "id": 6618,
-            "name": "Casa Pia AC",
-            "shortName": "Casa Pia",
-            "tla": "CAS",
-            "crest": "https://crests.football-data.org/6618.png"
-          },
-          "playedGames": 11,
-          "form": null,
-          "won": 2,
-          "draw": 2,
-          "lost": 7,
-          "points": 8,
-          "goalsFor": 6,
-          "goalsAgainst": 20,
-          "goalDifference": -14
         },
         {
           "position": 17,
