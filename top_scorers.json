@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-02T00:33:31.144045Z",
+    "last_updated": "2026-12-03T05:45:13.456952Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -10,7 +10,7 @@
                     "player_name": "Erling Haaland",
                     "team_name": "Manchester City FC",
                     "team_crest": "https://crests.football-data.org/65.png",
-                    "goals": 10,
+                    "goals": 11,
                     "assists": null,
                     "penalties": null,
                     "nationality": "Norway"
@@ -29,7 +29,7 @@
                     "team_name": "Everton FC",
                     "team_crest": "https://crests.football-data.org/62.png",
                     "goals": 6,
-                    "assists": 1,
+                    "assists": 2,
                     "penalties": null,
                     "nationality": "France"
                 },
@@ -40,6 +40,15 @@
                     "goals": 6,
                     "assists": 1,
                     "penalties": null,
+                    "nationality": "England"
+                },
+                {
+                    "player_name": "Harvey Barnes",
+                    "team_name": "Newcastle United FC",
+                    "team_crest": "https://crests.football-data.org/67.png",
+                    "goals": 6,
+                    "assists": 2,
+                    "penalties": 1,
                     "nationality": "England"
                 },
                 {
@@ -61,6 +70,15 @@
                     "nationality": "Brazil"
                 },
                 {
+                    "player_name": "Oliver McBurnie",
+                    "team_name": "Hull City AFC",
+                    "team_crest": "https://crests.football-data.org/322.png",
+                    "goals": 6,
+                    "assists": 3,
+                    "penalties": 2,
+                    "nationality": "Scotland"
+                },
+                {
                     "player_name": "João Pedro",
                     "team_name": "Chelsea FC",
                     "team_crest": "https://crests.football-data.org/61.png",
@@ -77,24 +95,6 @@
                     "assists": 2,
                     "penalties": null,
                     "nationality": "England"
-                },
-                {
-                    "player_name": "Rayan Cherki",
-                    "team_name": "Manchester City FC",
-                    "team_crest": "https://crests.football-data.org/65.png",
-                    "goals": 5,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "France"
-                },
-                {
-                    "player_name": "Dominic Calvert-Lewin",
-                    "team_name": "Leeds United FC",
-                    "team_crest": "https://crests.football-data.org/341.png",
-                    "goals": 5,
-                    "assists": 2,
-                    "penalties": 1,
-                    "nationality": "England"
                 }
             ]
         },
@@ -107,9 +107,9 @@
                     "player_name": "Raphinha",
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
-                    "goals": 18,
+                    "goals": 19,
                     "assists": 2,
-                    "penalties": 3,
+                    "penalties": 4,
                     "nationality": "Brazil"
                 },
                 {
@@ -134,7 +134,7 @@
                     "player_name": "Lamine Yamal",
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
-                    "goals": 11,
+                    "goals": 12,
                     "assists": 11,
                     "penalties": 1,
                     "nationality": "Spain"
