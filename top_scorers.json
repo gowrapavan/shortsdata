@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-04T06:27:41.121921Z",
+    "last_updated": "2026-12-05T14:47:47.547700Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -149,6 +149,15 @@
                     "nationality": "Croatia"
                 },
                 {
+                    "player_name": "Roberto Fernández",
+                    "team_name": "RCD Espanyol de Barcelona",
+                    "team_crest": "https://crests.football-data.org/80.png",
+                    "goals": 8,
+                    "assists": null,
+                    "penalties": null,
+                    "nationality": "Spain"
+                },
+                {
                     "player_name": "Fermín López",
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
@@ -158,13 +167,13 @@
                     "nationality": "Spain"
                 },
                 {
-                    "player_name": "Roberto Fernández",
-                    "team_name": "RCD Espanyol de Barcelona",
-                    "team_crest": "https://crests.football-data.org/80.png",
+                    "player_name": "Pierre-Emerick Aubameyang",
+                    "team_name": "RC Deportivo La Coruña",
+                    "team_crest": "https://crests.football-data.org/560.png",
                     "goals": 7,
-                    "assists": null,
+                    "assists": 2,
                     "penalties": null,
-                    "nationality": "Spain"
+                    "nationality": "Gabon"
                 },
                 {
                     "player_name": "Sergio Camello",
@@ -176,22 +185,13 @@
                     "nationality": "Spain"
                 },
                 {
-                    "player_name": "Adrián",
-                    "team_name": "Málaga CF",
-                    "team_crest": "https://crests.football-data.org/84.png",
+                    "player_name": "Lucas Boyé",
+                    "team_name": "Deportivo Alavés",
+                    "team_crest": "https://crests.football-data.org/263.png",
                     "goals": 7,
                     "assists": 1,
-                    "penalties": null,
-                    "nationality": "Spain"
-                },
-                {
-                    "player_name": "Pierre-Emerick Aubameyang",
-                    "team_name": "RC Deportivo La Coruña",
-                    "team_crest": "https://crests.football-data.org/560.png",
-                    "goals": 6,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "Gabon"
+                    "penalties": 2,
+                    "nationality": "Argentina"
                 }
             ]
         },
@@ -213,7 +213,7 @@
                     "player_name": "Gustavo Varela",
                     "team_name": "AC Monza",
                     "team_crest": "https://crests.football-data.org/5911.png",
-                    "goals": 11,
+                    "goals": 12,
                     "assists": 1,
                     "penalties": 3,
                     "nationality": "Portugal"
@@ -316,6 +316,24 @@
                     "nationality": "Czech Republic"
                 },
                 {
+                    "player_name": "Phillip Tietz",
+                    "team_name": "1. FSV Mainz 05",
+                    "team_crest": "https://crests.football-data.org/15.png",
+                    "goals": 8,
+                    "assists": null,
+                    "penalties": null,
+                    "nationality": "Germany"
+                },
+                {
+                    "player_name": "Michael Olise",
+                    "team_name": "FC Bayern München",
+                    "team_crest": "https://crests.football-data.org/5.png",
+                    "goals": 7,
+                    "assists": 3,
+                    "penalties": null,
+                    "nationality": "France"
+                },
+                {
                     "player_name": "Younes Ebnoutalib",
                     "team_name": "Eintracht Frankfurt",
                     "team_crest": "https://crests.football-data.org/19.png",
@@ -332,24 +350,6 @@
                     "assists": null,
                     "penalties": 1,
                     "nationality": "Austria"
-                },
-                {
-                    "player_name": "Phillip Tietz",
-                    "team_name": "1. FSV Mainz 05",
-                    "team_crest": "https://crests.football-data.org/15.png",
-                    "goals": 7,
-                    "assists": null,
-                    "penalties": null,
-                    "nationality": "Germany"
-                },
-                {
-                    "player_name": "Michael Olise",
-                    "team_name": "FC Bayern München",
-                    "team_crest": "https://crests.football-data.org/5.png",
-                    "goals": 6,
-                    "assists": 3,
-                    "penalties": null,
-                    "nationality": "France"
                 },
                 {
                     "player_name": "Igor Matanovic",
@@ -440,6 +440,15 @@
                     "nationality": "Central African Republic"
                 },
                 {
+                    "player_name": "Ferrán Torres",
+                    "team_name": "Paris Saint-Germain FC",
+                    "team_crest": "https://crests.football-data.org/524.png",
+                    "goals": 6,
+                    "assists": 1,
+                    "penalties": null,
+                    "nationality": "Spain"
+                },
+                {
                     "player_name": "Cameron Archer",
                     "team_name": "AJ Auxerre",
                     "team_crest": "https://crests.football-data.org/519.png",
@@ -474,15 +483,6 @@
                     "assists": null,
                     "penalties": 1,
                     "nationality": "Senegal"
-                },
-                {
-                    "player_name": "Florian Thauvin",
-                    "team_name": "Racing Club de Lens",
-                    "team_crest": "https://crests.football-data.org/546.png",
-                    "goals": 5,
-                    "assists": 9,
-                    "penalties": 3,
-                    "nationality": "France"
                 }
             ]
         },
@@ -491,6 +491,15 @@
             "code": "DED",
             "count": 10,
             "scorers": [
+                {
+                    "player_name": "Brynjolfur Darri Willumsson",
+                    "team_name": "FC Groningen",
+                    "team_crest": "https://crests.football-data.org/677.png",
+                    "goals": 10,
+                    "assists": 1,
+                    "penalties": null,
+                    "nationality": "Iceland"
+                },
                 {
                     "player_name": "Thom van Bergen",
                     "team_name": "FC Groningen",
@@ -508,15 +517,6 @@
                     "assists": 2,
                     "penalties": null,
                     "nationality": "Denmark"
-                },
-                {
-                    "player_name": "Brynjolfur Darri Willumsson",
-                    "team_name": "FC Groningen",
-                    "team_crest": "https://crests.football-data.org/677.png",
-                    "goals": 9,
-                    "assists": 1,
-                    "penalties": null,
-                    "nationality": "Iceland"
                 },
                 {
                     "player_name": "Milan Zonneveld",
