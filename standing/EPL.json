@@ -75,15 +75,15 @@
             "tla": "LIV",
             "crest": "https://crests.football-data.org/64.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 7,
           "draw": 4,
-          "lost": 2,
+          "lost": 3,
           "points": 25,
           "goalsFor": 21,
-          "goalsAgainst": 12,
-          "goalDifference": 9
+          "goalsAgainst": 13,
+          "goalDifference": 8
         },
         {
           "position": 4,
@@ -126,6 +126,25 @@
         {
           "position": 6,
           "team": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "shortName": "Chelsea",
+            "tla": "CHE",
+            "crest": "https://crests.football-data.org/61.png"
+          },
+          "playedGames": 14,
+          "form": null,
+          "won": 7,
+          "draw": 1,
+          "lost": 6,
+          "points": 22,
+          "goalsFor": 25,
+          "goalsAgainst": 24,
+          "goalDifference": 1
+        },
+        {
+          "position": 7,
+          "team": {
             "id": 402,
             "name": "Brentford FC",
             "shortName": "Brentford",
@@ -143,7 +162,7 @@
           "goalDifference": 13
         },
         {
-          "position": 7,
+          "position": 8,
           "team": {
             "id": 341,
             "name": "Leeds United FC",
@@ -162,7 +181,7 @@
           "goalDifference": 6
         },
         {
-          "position": 8,
+          "position": 9,
           "team": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -179,25 +198,6 @@
           "goalsFor": 15,
           "goalsAgainst": 12,
           "goalDifference": 3
-        },
-        {
-          "position": 9,
-          "team": {
-            "id": 61,
-            "name": "Chelsea FC",
-            "shortName": "Chelsea",
-            "tla": "CHE",
-            "crest": "https://crests.football-data.org/61.png"
-          },
-          "playedGames": 13,
-          "form": null,
-          "won": 6,
-          "draw": 1,
-          "lost": 6,
-          "points": 19,
-          "goalsFor": 24,
-          "goalsAgainst": 24,
-          "goalDifference": 0
         },
         {
           "position": 10,
