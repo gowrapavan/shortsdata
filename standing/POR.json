@@ -37,14 +37,14 @@
             "tla": "FCP",
             "crest": "https://crests.football-data.org/503.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 12,
-          "draw": 0,
+          "draw": 1,
           "lost": 0,
-          "points": 36,
-          "goalsFor": 29,
-          "goalsAgainst": 5,
+          "points": 37,
+          "goalsFor": 31,
+          "goalsAgainst": 7,
           "goalDifference": 24
         },
         {
@@ -56,15 +56,15 @@
             "tla": "BEN",
             "crest": "https://crests.football-data.org/1903.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
-          "won": 10,
+          "won": 11,
           "draw": 1,
           "lost": 1,
-          "points": 31,
-          "goalsFor": 34,
+          "points": 34,
+          "goalsFor": 38,
           "goalsAgainst": 10,
-          "goalDifference": 24
+          "goalDifference": 28
         },
         {
           "position": 3,
@@ -94,14 +94,14 @@
             "tla": "CD ",
             "crest": "https://crests.football-data.org/5530.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 7,
-          "draw": 3,
+          "draw": 4,
           "lost": 2,
-          "points": 24,
-          "goalsFor": 18,
-          "goalsAgainst": 8,
+          "points": 25,
+          "goalsFor": 20,
+          "goalsAgainst": 10,
           "goalDifference": 10
         },
         {
@@ -132,18 +132,37 @@
             "tla": "FCA",
             "crest": "https://crests.football-data.org/712.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 6,
           "draw": 3,
-          "lost": 3,
+          "lost": 4,
           "points": 21,
-          "goalsFor": 13,
-          "goalsAgainst": 8,
-          "goalDifference": 5
+          "goalsFor": 15,
+          "goalsAgainst": 11,
+          "goalDifference": 4
         },
         {
           "position": 7,
+          "team": {
+            "id": 5613,
+            "name": "Sporting Clube de Braga",
+            "shortName": "Braga",
+            "tla": "SCB",
+            "crest": "https://crests.football-data.org/5613.png"
+          },
+          "playedGames": 13,
+          "form": null,
+          "won": 6,
+          "draw": 3,
+          "lost": 4,
+          "points": 21,
+          "goalsFor": 17,
+          "goalsAgainst": 14,
+          "goalDifference": 3
+        },
+        {
+          "position": 8,
           "team": {
             "id": 5527,
             "name": "Académico de Viseu FC",
@@ -160,25 +179,6 @@
           "goalsFor": 16,
           "goalsAgainst": 15,
           "goalDifference": 1
-        },
-        {
-          "position": 8,
-          "team": {
-            "id": 5613,
-            "name": "Sporting Clube de Braga",
-            "shortName": "Braga",
-            "tla": "SCB",
-            "crest": "https://crests.football-data.org/5613.png"
-          },
-          "playedGames": 12,
-          "form": null,
-          "won": 5,
-          "draw": 3,
-          "lost": 4,
-          "points": 18,
-          "goalsFor": 14,
-          "goalsAgainst": 12,
-          "goalDifference": 2
         },
         {
           "position": 9,
@@ -246,15 +246,15 @@
             "tla": "CDN",
             "crest": "https://crests.football-data.org/5529.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 4,
           "draw": 1,
-          "lost": 7,
+          "lost": 8,
           "points": 13,
           "goalsFor": 13,
-          "goalsAgainst": 20,
-          "goalDifference": -7
+          "goalsAgainst": 24,
+          "goalDifference": -11
         },
         {
           "position": 13,
