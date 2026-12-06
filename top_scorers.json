@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05T14:47:47.547700Z",
+    "last_updated": "2026-12-06T14:46:28.769784Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -10,10 +10,19 @@
                     "player_name": "Erling Haaland",
                     "team_name": "Manchester City FC",
                     "team_crest": "https://crests.football-data.org/65.png",
-                    "goals": 11,
+                    "goals": 12,
                     "assists": null,
-                    "penalties": null,
+                    "penalties": 1,
                     "nationality": "Norway"
+                },
+                {
+                    "player_name": "Thierno Barry",
+                    "team_name": "Everton FC",
+                    "team_crest": "https://crests.football-data.org/62.png",
+                    "goals": 7,
+                    "assists": 2,
+                    "penalties": null,
+                    "nationality": "France"
                 },
                 {
                     "player_name": "Alexander Isak",
@@ -25,13 +34,13 @@
                     "nationality": "Sweden"
                 },
                 {
-                    "player_name": "Thierno Barry",
-                    "team_name": "Everton FC",
-                    "team_crest": "https://crests.football-data.org/62.png",
-                    "goals": 6,
+                    "player_name": "Dominic Calvert-Lewin",
+                    "team_name": "Leeds United FC",
+                    "team_crest": "https://crests.football-data.org/341.png",
+                    "goals": 7,
                     "assists": 2,
-                    "penalties": null,
-                    "nationality": "France"
+                    "penalties": 1,
+                    "nationality": "England"
                 },
                 {
                     "player_name": "Marcus Tavernier",
@@ -86,15 +95,6 @@
                     "assists": 3,
                     "penalties": null,
                     "nationality": "Brazil"
-                },
-                {
-                    "player_name": "Morgan Rogers",
-                    "team_name": "Chelsea FC",
-                    "team_crest": "https://crests.football-data.org/61.png",
-                    "goals": 5,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "England"
                 }
             ]
         },
@@ -107,7 +107,7 @@
                     "player_name": "Raphinha",
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
-                    "goals": 19,
+                    "goals": 21,
                     "assists": 2,
                     "penalties": 4,
                     "nationality": "Brazil"
@@ -143,9 +143,9 @@
                     "player_name": "Ante Budimir",
                     "team_name": "CA Osasuna",
                     "team_crest": "https://crests.football-data.org/79.png",
-                    "goals": 9,
+                    "goals": 10,
                     "assists": null,
-                    "penalties": 4,
+                    "penalties": 5,
                     "nationality": "Croatia"
                 },
                 {
@@ -162,7 +162,7 @@
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
                     "goals": 8,
-                    "assists": 5,
+                    "assists": 6,
                     "penalties": null,
                     "nationality": "Spain"
                 },
@@ -222,10 +222,28 @@
                     "player_name": "Nikola Krstović",
                     "team_name": "Atalanta BC",
                     "team_crest": "https://crests.football-data.org/102.png",
-                    "goals": 8,
+                    "goals": 9,
                     "assists": 2,
                     "penalties": null,
                     "nationality": "Montenegro"
+                },
+                {
+                    "player_name": "Marcus Thuram-Ulien",
+                    "team_name": "FC Internazionale Milano",
+                    "team_crest": "https://crests.football-data.org/108.png",
+                    "goals": 9,
+                    "assists": 3,
+                    "penalties": null,
+                    "nationality": "France"
+                },
+                {
+                    "player_name": "Francesco Esposito",
+                    "team_name": "FC Internazionale Milano",
+                    "team_crest": "https://crests.football-data.org/108.png",
+                    "goals": 8,
+                    "assists": 1,
+                    "penalties": null,
+                    "nationality": "Italy"
                 },
                 {
                     "player_name": "Antonio Raimondo",
@@ -237,15 +255,6 @@
                     "nationality": "Italy"
                 },
                 {
-                    "player_name": "Marcus Thuram-Ulien",
-                    "team_name": "FC Internazionale Milano",
-                    "team_crest": "https://crests.football-data.org/108.png",
-                    "goals": 8,
-                    "assists": 3,
-                    "penalties": null,
-                    "nationality": "France"
-                },
-                {
                     "player_name": "Anastasios Douvikas",
                     "team_name": "Como 1907",
                     "team_crest": "https://crests.football-data.org/7397.png",
@@ -253,15 +262,6 @@
                     "assists": null,
                     "penalties": null,
                     "nationality": "Greece"
-                },
-                {
-                    "player_name": "Francesco Esposito",
-                    "team_name": "FC Internazionale Milano",
-                    "team_crest": "https://crests.football-data.org/108.png",
-                    "goals": 6,
-                    "assists": 1,
-                    "penalties": null,
-                    "nationality": "Italy"
                 },
                 {
                     "player_name": "Alphadjo Cisse",
@@ -298,6 +298,15 @@
             "count": 10,
             "scorers": [
                 {
+                    "player_name": "Patrik Schick",
+                    "team_name": "Bayer 04 Leverkusen",
+                    "team_crest": "https://crests.football-data.org/3.png",
+                    "goals": 13,
+                    "assists": 2,
+                    "penalties": 2,
+                    "nationality": "Czech Republic"
+                },
+                {
                     "player_name": "Niclas Füllkrug",
                     "team_name": "SV Werder Bremen",
                     "team_crest": "https://crests.football-data.org/12.png",
@@ -305,15 +314,6 @@
                     "assists": 1,
                     "penalties": 3,
                     "nationality": "Germany"
-                },
-                {
-                    "player_name": "Patrik Schick",
-                    "team_name": "Bayer 04 Leverkusen",
-                    "team_crest": "https://crests.football-data.org/3.png",
-                    "goals": 10,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "Czech Republic"
                 },
                 {
                     "player_name": "Phillip Tietz",
@@ -338,7 +338,7 @@
                     "team_name": "Eintracht Frankfurt",
                     "team_crest": "https://crests.football-data.org/19.png",
                     "goals": 7,
-                    "assists": 1,
+                    "assists": 2,
                     "penalties": null,
                     "nationality": "Germany"
                 },
@@ -431,6 +431,15 @@
                     "nationality": "Ivory Coast"
                 },
                 {
+                    "player_name": "Cameron Archer",
+                    "team_name": "AJ Auxerre",
+                    "team_crest": "https://crests.football-data.org/519.png",
+                    "goals": 7,
+                    "assists": null,
+                    "penalties": null,
+                    "nationality": "England"
+                },
+                {
                     "player_name": "Louis Mafouta",
                     "team_name": "Le Mans FC",
                     "team_crest": "https://crests.football-data.org/535.png",
@@ -447,15 +456,6 @@
                     "assists": 1,
                     "penalties": null,
                     "nationality": "Spain"
-                },
-                {
-                    "player_name": "Cameron Archer",
-                    "team_name": "AJ Auxerre",
-                    "team_crest": "https://crests.football-data.org/519.png",
-                    "goals": 6,
-                    "assists": null,
-                    "penalties": null,
-                    "nationality": "England"
                 },
                 {
                     "player_name": "Casper Tengstedt",
@@ -510,6 +510,15 @@
                     "nationality": "Netherlands"
                 },
                 {
+                    "player_name": "Sven Mijnans",
+                    "team_name": "PSV",
+                    "team_crest": "https://crests.football-data.org/674.png",
+                    "goals": 10,
+                    "assists": 4,
+                    "penalties": null,
+                    "nationality": "Netherlands"
+                },
+                {
                     "player_name": "Søren Tengstedt",
                     "team_name": "Go Ahead Eagles",
                     "team_crest": "https://crests.football-data.org/718.png",
@@ -528,13 +537,13 @@
                     "nationality": "Netherlands"
                 },
                 {
-                    "player_name": "Sven Mijnans",
-                    "team_name": "PSV",
-                    "team_crest": "https://crests.football-data.org/674.png",
+                    "player_name": "Toluwalas Arokodare",
+                    "team_name": "AFC Ajax",
+                    "team_crest": "https://crests.football-data.org/678.png",
                     "goals": 9,
-                    "assists": 4,
+                    "assists": 1,
                     "penalties": null,
-                    "nationality": "Netherlands"
+                    "nationality": "Nigeria"
                 },
                 {
                     "player_name": "Wout Weghorst",
@@ -555,31 +564,22 @@
                     "nationality": "Ukraine"
                 },
                 {
+                    "player_name": "Rafik el Arguioui",
+                    "team_name": "SC Cambuur-Leeuwarden",
+                    "team_crest": "https://crests.football-data.org/1909.png",
+                    "goals": 8,
+                    "assists": 4,
+                    "penalties": null,
+                    "nationality": "Netherlands"
+                },
+                {
                     "player_name": "Julian Brandt",
                     "team_name": "AFC Ajax",
                     "team_crest": "https://crests.football-data.org/678.png",
                     "goals": 7,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "Germany"
-                },
-                {
-                    "player_name": "Ruben van Bommel",
-                    "team_name": "PSV",
-                    "team_crest": "https://crests.football-data.org/674.png",
-                    "goals": 7,
                     "assists": 3,
                     "penalties": null,
-                    "nationality": "Netherlands"
-                },
-                {
-                    "player_name": "Rafik el Arguioui",
-                    "team_name": "SC Cambuur-Leeuwarden",
-                    "team_crest": "https://crests.football-data.org/1909.png",
-                    "goals": 7,
-                    "assists": 4,
-                    "penalties": null,
-                    "nationality": "Netherlands"
+                    "nationality": "Germany"
                 }
             ]
         },
