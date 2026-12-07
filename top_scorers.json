@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06T14:46:28.769784Z",
+    "last_updated": "2026-12-07T17:42:06.328131Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -176,6 +176,15 @@
                     "nationality": "Gabon"
                 },
                 {
+                    "player_name": "Álex Baena",
+                    "team_name": "Club Atlético de Madrid",
+                    "team_crest": "https://crests.football-data.org/78.png",
+                    "goals": 7,
+                    "assists": 4,
+                    "penalties": null,
+                    "nationality": "Spain"
+                },
+                {
                     "player_name": "Sergio Camello",
                     "team_name": "Rayo Vallecano de Madrid",
                     "team_crest": "https://crests.football-data.org/87.png",
@@ -183,15 +192,6 @@
                     "assists": 2,
                     "penalties": null,
                     "nationality": "Spain"
-                },
-                {
-                    "player_name": "Lucas Boyé",
-                    "team_name": "Deportivo Alavés",
-                    "team_crest": "https://crests.football-data.org/263.png",
-                    "goals": 7,
-                    "assists": 1,
-                    "penalties": 2,
-                    "nationality": "Argentina"
                 }
             ]
         },
@@ -395,6 +395,15 @@
             "count": 10,
             "scorers": [
                 {
+                    "player_name": "Esteban Lepaul",
+                    "team_name": "Stade Rennais FC 1901",
+                    "team_crest": "https://crests.football-data.org/529.png",
+                    "goals": 11,
+                    "assists": 1,
+                    "penalties": 5,
+                    "nationality": "France"
+                },
+                {
                     "player_name": "Amine Gouiri",
                     "team_name": "Olympique de Marseille",
                     "team_crest": "https://crests.football-data.org/516.png",
@@ -402,15 +411,6 @@
                     "assists": 4,
                     "penalties": 1,
                     "nationality": "Algeria"
-                },
-                {
-                    "player_name": "Esteban Lepaul",
-                    "team_name": "Stade Rennais FC 1901",
-                    "team_crest": "https://crests.football-data.org/529.png",
-                    "goals": 9,
-                    "assists": null,
-                    "penalties": 5,
-                    "nationality": "France"
                 },
                 {
                     "player_name": "Lassine Sinayoko",
@@ -458,6 +458,15 @@
                     "nationality": "Spain"
                 },
                 {
+                    "player_name": "Ludovic Ajorque",
+                    "team_name": "Stade Brestois 29",
+                    "team_crest": "https://crests.football-data.org/512.png",
+                    "goals": 6,
+                    "assists": 2,
+                    "penalties": 1,
+                    "nationality": "France"
+                },
+                {
                     "player_name": "Casper Tengstedt",
                     "team_name": "Toulouse FC",
                     "team_crest": "https://crests.football-data.org/511.png",
@@ -473,15 +482,6 @@
                     "goals": 6,
                     "assists": 1,
                     "penalties": null,
-                    "nationality": "Senegal"
-                },
-                {
-                    "player_name": "Boulaye Dia",
-                    "team_name": "Stade Rennais FC 1901",
-                    "team_crest": "https://crests.football-data.org/529.png",
-                    "goals": 6,
-                    "assists": null,
-                    "penalties": 1,
                     "nationality": "Senegal"
                 }
             ]
@@ -523,7 +523,7 @@
                     "team_name": "Go Ahead Eagles",
                     "team_crest": "https://crests.football-data.org/718.png",
                     "goals": 9,
-                    "assists": 2,
+                    "assists": 3,
                     "penalties": null,
                     "nationality": "Denmark"
                 },
@@ -555,6 +555,15 @@
                     "nationality": "Netherlands"
                 },
                 {
+                    "player_name": "Julian Brandt",
+                    "team_name": "AFC Ajax",
+                    "team_crest": "https://crests.football-data.org/678.png",
+                    "goals": 8,
+                    "assists": 3,
+                    "penalties": null,
+                    "nationality": "Germany"
+                },
+                {
                     "player_name": "Artem Stepanov",
                     "team_name": "FC Utrecht",
                     "team_crest": "https://crests.football-data.org/676.png",
@@ -571,15 +580,6 @@
                     "assists": 4,
                     "penalties": null,
                     "nationality": "Netherlands"
-                },
-                {
-                    "player_name": "Julian Brandt",
-                    "team_name": "AFC Ajax",
-                    "team_crest": "https://crests.football-data.org/678.png",
-                    "goals": 7,
-                    "assists": 3,
-                    "penalties": null,
-                    "nationality": "Germany"
                 }
             ]
         },
