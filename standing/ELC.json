@@ -37,18 +37,37 @@
             "tla": "WOL",
             "crest": "https://crests.football-data.org/76.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
-          "won": 11,
+          "won": 12,
           "draw": 5,
           "lost": 3,
-          "points": 38,
-          "goalsFor": 35,
+          "points": 41,
+          "goalsFor": 36,
           "goalsAgainst": 20,
-          "goalDifference": 15
+          "goalDifference": 16
         },
         {
           "position": 2,
+          "team": {
+            "id": 343,
+            "name": "Middlesbrough FC",
+            "shortName": "Middlesbrough",
+            "tla": "MID",
+            "crest": "https://crests.football-data.org/343.png"
+          },
+          "playedGames": 20,
+          "form": null,
+          "won": 11,
+          "draw": 6,
+          "lost": 3,
+          "points": 39,
+          "goalsFor": 37,
+          "goalsAgainst": 23,
+          "goalDifference": 14
+        },
+        {
+          "position": 3,
           "team": {
             "id": 74,
             "name": "West Bromwich Albion FC",
@@ -56,18 +75,18 @@
             "tla": "WBA",
             "crest": "https://crests.football-data.org/74.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 11,
-          "draw": 5,
+          "draw": 6,
           "lost": 3,
-          "points": 38,
-          "goalsFor": 31,
-          "goalsAgainst": 18,
+          "points": 39,
+          "goalsFor": 32,
+          "goalsAgainst": 19,
           "goalDifference": 13
         },
         {
-          "position": 3,
+          "position": 4,
           "team": {
             "id": 70,
             "name": "Stoke City FC",
@@ -86,45 +105,7 @@
           "goalDifference": 8
         },
         {
-          "position": 4,
-          "team": {
-            "id": 343,
-            "name": "Middlesbrough FC",
-            "shortName": "Middlesbrough",
-            "tla": "MID",
-            "crest": "https://crests.football-data.org/343.png"
-          },
-          "playedGames": 19,
-          "form": null,
-          "won": 10,
-          "draw": 6,
-          "lost": 3,
-          "points": 36,
-          "goalsFor": 35,
-          "goalsAgainst": 23,
-          "goalDifference": 12
-        },
-        {
           "position": 5,
-          "team": {
-            "id": 72,
-            "name": "Swansea City AFC",
-            "shortName": "Swansea",
-            "tla": "SWA",
-            "crest": "https://crests.football-data.org/72.png"
-          },
-          "playedGames": 19,
-          "form": null,
-          "won": 10,
-          "draw": 3,
-          "lost": 6,
-          "points": 33,
-          "goalsFor": 32,
-          "goalsAgainst": 24,
-          "goalDifference": 8
-        },
-        {
-          "position": 6,
           "team": {
             "id": 332,
             "name": "Birmingham City FC",
@@ -132,15 +113,34 @@
             "tla": "BIR",
             "crest": "https://crests.football-data.org/332.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 9,
-          "draw": 5,
+          "draw": 6,
           "lost": 5,
-          "points": 32,
-          "goalsFor": 33,
-          "goalsAgainst": 21,
+          "points": 33,
+          "goalsFor": 36,
+          "goalsAgainst": 24,
           "goalDifference": 12
+        },
+        {
+          "position": 6,
+          "team": {
+            "id": 72,
+            "name": "Swansea City AFC",
+            "shortName": "Swansea",
+            "tla": "SWA",
+            "crest": "https://crests.football-data.org/72.png"
+          },
+          "playedGames": 20,
+          "form": null,
+          "won": 10,
+          "draw": 3,
+          "lost": 7,
+          "points": 33,
+          "goalsFor": 33,
+          "goalsAgainst": 26,
+          "goalDifference": 7
         },
         {
           "position": 7,
@@ -164,59 +164,59 @@
         {
           "position": 8,
           "team": {
-            "id": 69,
-            "name": "Queens Park Rangers FC",
-            "shortName": "QPR",
-            "tla": "QPR",
-            "crest": "https://crests.football-data.org/69.png"
-          },
-          "playedGames": 19,
-          "form": null,
-          "won": 7,
-          "draw": 8,
-          "lost": 4,
-          "points": 29,
-          "goalsFor": 27,
-          "goalsAgainst": 21,
-          "goalDifference": 6
-        },
-        {
-          "position": 9,
-          "team": {
-            "id": 563,
-            "name": "West Ham United FC",
-            "shortName": "West Ham",
-            "tla": "WHU",
-            "crest": "https://crests.football-data.org/563.png"
-          },
-          "playedGames": 19,
-          "form": null,
-          "won": 7,
-          "draw": 7,
-          "lost": 5,
-          "points": 28,
-          "goalsFor": 40,
-          "goalsAgainst": 26,
-          "goalDifference": 14
-        },
-        {
-          "position": 10,
-          "team": {
             "id": 356,
             "name": "Sheffield United FC",
             "shortName": "Sheffield Utd",
             "tla": "SHE",
             "crest": "https://crests.football-data.org/356.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 7,
-          "draw": 7,
+          "draw": 8,
           "lost": 5,
-          "points": 28,
-          "goalsFor": 28,
-          "goalsAgainst": 22,
+          "points": 29,
+          "goalsFor": 30,
+          "goalsAgainst": 24,
           "goalDifference": 6
+        },
+        {
+          "position": 9,
+          "team": {
+            "id": 69,
+            "name": "Queens Park Rangers FC",
+            "shortName": "QPR",
+            "tla": "QPR",
+            "crest": "https://crests.football-data.org/69.png"
+          },
+          "playedGames": 20,
+          "form": null,
+          "won": 7,
+          "draw": 8,
+          "lost": 5,
+          "points": 29,
+          "goalsFor": 27,
+          "goalsAgainst": 22,
+          "goalDifference": 5
+        },
+        {
+          "position": 10,
+          "team": {
+            "id": 404,
+            "name": "Wrexham AFC",
+            "shortName": "Wrexham",
+            "tla": "WRE",
+            "crest": "https://crests.football-data.org/404.png"
+          },
+          "playedGames": 20,
+          "form": null,
+          "won": 7,
+          "draw": 8,
+          "lost": 5,
+          "points": 29,
+          "goalsFor": 24,
+          "goalsAgainst": 22,
+          "goalDifference": 2
         },
         {
           "position": 11,
@@ -227,18 +227,37 @@
             "tla": "BLA",
             "crest": "https://crests.football-data.org/59.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 8,
-          "draw": 4,
+          "draw": 5,
           "lost": 7,
-          "points": 28,
-          "goalsFor": 27,
-          "goalsAgainst": 28,
+          "points": 29,
+          "goalsFor": 29,
+          "goalsAgainst": 30,
           "goalDifference": -1
         },
         {
           "position": 12,
+          "team": {
+            "id": 563,
+            "name": "West Ham United FC",
+            "shortName": "West Ham",
+            "tla": "WHU",
+            "crest": "https://crests.football-data.org/563.png"
+          },
+          "playedGames": 20,
+          "form": null,
+          "won": 7,
+          "draw": 7,
+          "lost": 6,
+          "points": 28,
+          "goalsFor": 40,
+          "goalsAgainst": 28,
+          "goalDifference": 12
+        },
+        {
+          "position": 13,
           "team": {
             "id": 68,
             "name": "Norwich City FC",
@@ -246,37 +265,37 @@
             "tla": "NOR",
             "crest": "https://crests.football-data.org/68.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 8,
-          "draw": 3,
+          "draw": 4,
           "lost": 8,
-          "points": 27,
-          "goalsFor": 37,
-          "goalsAgainst": 28,
+          "points": 28,
+          "goalsFor": 39,
+          "goalsAgainst": 30,
           "goalDifference": 9
         },
         {
-          "position": 13,
+          "position": 14,
           "team": {
-            "id": 404,
-            "name": "Wrexham AFC",
-            "shortName": "Wrexham",
-            "tla": "WRE",
-            "crest": "https://crests.football-data.org/404.png"
+            "id": 60,
+            "name": "Bolton Wanderers FC",
+            "shortName": "Bolton",
+            "tla": "BOL",
+            "crest": "https://crests.football-data.org/60.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
-          "won": 6,
-          "draw": 8,
-          "lost": 5,
-          "points": 26,
-          "goalsFor": 22,
-          "goalsAgainst": 22,
-          "goalDifference": 0
+          "won": 8,
+          "draw": 3,
+          "lost": 9,
+          "points": 27,
+          "goalsFor": 31,
+          "goalsAgainst": 37,
+          "goalDifference": -6
         },
         {
-          "position": 14,
+          "position": 15,
           "team": {
             "id": 325,
             "name": "Portsmouth FC",
@@ -295,25 +314,6 @@
           "goalDifference": 0
         },
         {
-          "position": 15,
-          "team": {
-            "id": 60,
-            "name": "Bolton Wanderers FC",
-            "shortName": "Bolton",
-            "tla": "BOL",
-            "crest": "https://crests.football-data.org/60.png"
-          },
-          "playedGames": 19,
-          "form": null,
-          "won": 7,
-          "draw": 3,
-          "lost": 9,
-          "points": 24,
-          "goalsFor": 29,
-          "goalsAgainst": 36,
-          "goalDifference": -7
-        },
-        {
           "position": 16,
           "team": {
             "id": 348,
@@ -322,15 +322,15 @@
             "tla": "CHA",
             "crest": "https://crests.football-data.org/348.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 6,
           "draw": 5,
-          "lost": 8,
+          "lost": 9,
           "points": 23,
           "goalsFor": 20,
-          "goalsAgainst": 27,
-          "goalDifference": -7
+          "goalsAgainst": 29,
+          "goalDifference": -9
         },
         {
           "position": 17,
@@ -341,14 +341,14 @@
             "tla": "MIL",
             "crest": "https://crests.football-data.org/384.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 6,
-          "draw": 3,
+          "draw": 4,
           "lost": 10,
-          "points": 21,
-          "goalsFor": 26,
-          "goalsAgainst": 32,
+          "points": 22,
+          "goalsFor": 28,
+          "goalsAgainst": 34,
           "goalDifference": -6
         },
         {
@@ -360,14 +360,14 @@
             "tla": "CAR",
             "crest": "https://crests.football-data.org/715.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 5,
-          "draw": 6,
+          "draw": 7,
           "lost": 8,
-          "points": 21,
-          "goalsFor": 31,
-          "goalsAgainst": 38,
+          "points": 22,
+          "goalsFor": 32,
+          "goalsAgainst": 39,
           "goalDifference": -7
         },
         {
@@ -398,14 +398,14 @@
             "tla": "WAT",
             "crest": "https://crests.football-data.org/346.png"
           },
-          "playedGames": 19,
+          "playedGames": 20,
           "form": null,
           "won": 4,
-          "draw": 4,
+          "draw": 5,
           "lost": 11,
-          "points": 16,
-          "goalsFor": 14,
-          "goalsAgainst": 30,
+          "points": 17,
+          "goalsFor": 17,
+          "goalsAgainst": 33,
           "goalDifference": -16
         },
         {
