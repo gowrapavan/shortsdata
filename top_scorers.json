@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-08T17:18:14.452356Z",
+    "last_updated": "2026-12-09T19:31:02.441597Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -589,6 +589,15 @@
             "count": 10,
             "scorers": [
                 {
+                    "player_name": "Nicolo Tresoldi",
+                    "team_name": "Club Brugge KV",
+                    "team_crest": "https://crests.football-data.org/851.png",
+                    "goals": 6,
+                    "assists": null,
+                    "penalties": 2,
+                    "nationality": "Italy"
+                },
+                {
                     "player_name": "Kylian Mbappé",
                     "team_name": "Real Madrid CF",
                     "team_crest": "https://crests.football-data.org/86.png",
@@ -596,6 +605,15 @@
                     "assists": 2,
                     "penalties": null,
                     "nationality": "France"
+                },
+                {
+                    "player_name": "Erling Haaland",
+                    "team_name": "Manchester City FC",
+                    "team_crest": "https://crests.football-data.org/65.png",
+                    "goals": 6,
+                    "assists": null,
+                    "penalties": null,
+                    "nationality": "Norway"
                 },
                 {
                     "player_name": "Luis Suárez",
@@ -616,22 +634,13 @@
                     "nationality": "Greece"
                 },
                 {
-                    "player_name": "Nicolo Tresoldi",
-                    "team_name": "Club Brugge KV",
-                    "team_crest": "https://crests.football-data.org/851.png",
-                    "goals": 5,
-                    "assists": null,
-                    "penalties": 2,
-                    "nationality": "Italy"
-                },
-                {
-                    "player_name": "Erling Haaland",
-                    "team_name": "Manchester City FC",
-                    "team_crest": "https://crests.football-data.org/65.png",
+                    "player_name": "Raphinha",
+                    "team_name": "FC Barcelona",
+                    "team_crest": "https://crests.football-data.org/81.png",
                     "goals": 5,
                     "assists": null,
                     "penalties": null,
-                    "nationality": "Norway"
+                    "nationality": "Brazil"
                 },
                 {
                     "player_name": "Donyell Malen",
@@ -650,15 +659,6 @@
                     "assists": null,
                     "penalties": 1,
                     "nationality": "Guinea"
-                },
-                {
-                    "player_name": "Raphinha",
-                    "team_name": "FC Barcelona",
-                    "team_crest": "https://crests.football-data.org/81.png",
-                    "goals": 4,
-                    "assists": null,
-                    "penalties": null,
-                    "nationality": "Brazil"
                 },
                 {
                     "player_name": "Ermedin Demirovic",
