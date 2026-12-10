@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-09T19:31:02.441597Z",
+    "last_updated": "2026-12-10T21:30:01.420245Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -589,6 +589,15 @@
             "count": 10,
             "scorers": [
                 {
+                    "player_name": "Kylian Mbappé",
+                    "team_name": "Real Madrid CF",
+                    "team_crest": "https://crests.football-data.org/86.png",
+                    "goals": 8,
+                    "assists": 2,
+                    "penalties": null,
+                    "nationality": "France"
+                },
+                {
                     "player_name": "Nicolo Tresoldi",
                     "team_name": "Club Brugge KV",
                     "team_crest": "https://crests.football-data.org/851.png",
@@ -596,15 +605,6 @@
                     "assists": null,
                     "penalties": 2,
                     "nationality": "Italy"
-                },
-                {
-                    "player_name": "Kylian Mbappé",
-                    "team_name": "Real Madrid CF",
-                    "team_crest": "https://crests.football-data.org/86.png",
-                    "goals": 6,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "France"
                 },
                 {
                     "player_name": "Erling Haaland",
@@ -634,6 +634,15 @@
                     "nationality": "Greece"
                 },
                 {
+                    "player_name": "Sehrou Guirassy",
+                    "team_name": "Borussia Dortmund",
+                    "team_crest": "https://crests.football-data.org/4.png",
+                    "goals": 5,
+                    "assists": null,
+                    "penalties": 2,
+                    "nationality": "Guinea"
+                },
+                {
                     "player_name": "Raphinha",
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
@@ -650,15 +659,6 @@
                     "assists": 2,
                     "penalties": 3,
                     "nationality": "Netherlands"
-                },
-                {
-                    "player_name": "Sehrou Guirassy",
-                    "team_name": "Borussia Dortmund",
-                    "team_crest": "https://crests.football-data.org/4.png",
-                    "goals": 4,
-                    "assists": null,
-                    "penalties": 1,
-                    "nationality": "Guinea"
                 },
                 {
                     "player_name": "Ermedin Demirovic",
