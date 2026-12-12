@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-11T22:31:44.667659Z",
+    "last_updated": "2026-12-12T21:08:51.208344Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -10,7 +10,7 @@
                     "player_name": "Erling Haaland",
                     "team_name": "Manchester City FC",
                     "team_crest": "https://crests.football-data.org/65.png",
-                    "goals": 12,
+                    "goals": 13,
                     "assists": null,
                     "penalties": 1,
                     "nationality": "Norway"
@@ -52,6 +52,15 @@
                     "nationality": "England"
                 },
                 {
+                    "player_name": "Morgan Rogers",
+                    "team_name": "Chelsea FC",
+                    "team_crest": "https://crests.football-data.org/61.png",
+                    "goals": 6,
+                    "assists": 2,
+                    "penalties": null,
+                    "nationality": "England"
+                },
+                {
                     "player_name": "Harvey Barnes",
                     "team_name": "Newcastle United FC",
                     "team_crest": "https://crests.football-data.org/67.png",
@@ -86,15 +95,6 @@
                     "assists": 3,
                     "penalties": 2,
                     "nationality": "Scotland"
-                },
-                {
-                    "player_name": "João Pedro",
-                    "team_name": "Chelsea FC",
-                    "team_crest": "https://crests.football-data.org/61.png",
-                    "goals": 5,
-                    "assists": 3,
-                    "penalties": null,
-                    "nationality": "Brazil"
                 }
             ]
         },
@@ -107,9 +107,9 @@
                     "player_name": "Raphinha",
                     "team_name": "FC Barcelona",
                     "team_crest": "https://crests.football-data.org/81.png",
-                    "goals": 21,
-                    "assists": 2,
-                    "penalties": 4,
+                    "goals": 22,
+                    "assists": 3,
+                    "penalties": 5,
                     "nationality": "Brazil"
                 },
                 {
@@ -125,7 +125,7 @@
                     "player_name": "Yassir Zabiri",
                     "team_name": "Real Racing Club de Santander",
                     "team_crest": "https://crests.football-data.org/5335.png",
-                    "goals": 12,
+                    "goals": 13,
                     "assists": null,
                     "penalties": null,
                     "nationality": "Morocco"
@@ -137,6 +137,15 @@
                     "goals": 12,
                     "assists": 11,
                     "penalties": 1,
+                    "nationality": "Spain"
+                },
+                {
+                    "player_name": "Fermín López",
+                    "team_name": "FC Barcelona",
+                    "team_crest": "https://crests.football-data.org/81.png",
+                    "goals": 10,
+                    "assists": 6,
+                    "penalties": null,
                     "nationality": "Spain"
                 },
                 {
@@ -154,15 +163,6 @@
                     "team_crest": "https://crests.football-data.org/80.png",
                     "goals": 8,
                     "assists": null,
-                    "penalties": null,
-                    "nationality": "Spain"
-                },
-                {
-                    "player_name": "Fermín López",
-                    "team_name": "FC Barcelona",
-                    "team_crest": "https://crests.football-data.org/81.png",
-                    "goals": 8,
-                    "assists": 6,
                     "penalties": null,
                     "nationality": "Spain"
                 },
@@ -316,6 +316,15 @@
                     "nationality": "Germany"
                 },
                 {
+                    "player_name": "Younes Ebnoutalib",
+                    "team_name": "Eintracht Frankfurt",
+                    "team_crest": "https://crests.football-data.org/19.png",
+                    "goals": 8,
+                    "assists": 2,
+                    "penalties": null,
+                    "nationality": "Germany"
+                },
+                {
                     "player_name": "Phillip Tietz",
                     "team_name": "1. FSV Mainz 05",
                     "team_crest": "https://crests.football-data.org/15.png",
@@ -334,15 +343,6 @@
                     "nationality": "France"
                 },
                 {
-                    "player_name": "Younes Ebnoutalib",
-                    "team_name": "Eintracht Frankfurt",
-                    "team_crest": "https://crests.football-data.org/19.png",
-                    "goals": 7,
-                    "assists": 2,
-                    "penalties": null,
-                    "nationality": "Germany"
-                },
-                {
                     "player_name": "Michael Gregoritsch",
                     "team_name": "FC Augsburg",
                     "team_crest": "https://crests.football-data.org/16.png",
@@ -350,6 +350,24 @@
                     "assists": null,
                     "penalties": 1,
                     "nationality": "Austria"
+                },
+                {
+                    "player_name": "Felix Kalu Nmecha",
+                    "team_name": "Borussia Dortmund",
+                    "team_crest": "https://crests.football-data.org/4.png",
+                    "goals": 7,
+                    "assists": null,
+                    "penalties": null,
+                    "nationality": "Germany"
+                },
+                {
+                    "player_name": "Said El Mala",
+                    "team_name": "1. FC Köln",
+                    "team_crest": "https://crests.football-data.org/1.png",
+                    "goals": 6,
+                    "assists": 4,
+                    "penalties": 1,
+                    "nationality": "Germany"
                 },
                 {
                     "player_name": "Igor Matanovic",
@@ -368,24 +386,6 @@
                     "assists": 2,
                     "penalties": null,
                     "nationality": "Germany"
-                },
-                {
-                    "player_name": "Felix Kalu Nmecha",
-                    "team_name": "Borussia Dortmund",
-                    "team_crest": "https://crests.football-data.org/4.png",
-                    "goals": 6,
-                    "assists": null,
-                    "penalties": null,
-                    "nationality": "Germany"
-                },
-                {
-                    "player_name": "Christopher Nkunku",
-                    "team_name": "RB Leipzig",
-                    "team_crest": "https://crests.football-data.org/721.png",
-                    "goals": 6,
-                    "assists": 3,
-                    "penalties": 1,
-                    "nationality": "France"
                 }
             ]
         },
@@ -453,9 +453,18 @@
                     "team_name": "Paris Saint-Germain FC",
                     "team_crest": "https://crests.football-data.org/524.png",
                     "goals": 6,
-                    "assists": 1,
+                    "assists": 2,
                     "penalties": null,
                     "nationality": "Spain"
+                },
+                {
+                    "player_name": "Amine El Ouazzani",
+                    "team_name": "Angers SCO",
+                    "team_crest": "https://crests.football-data.org/532.png",
+                    "goals": 6,
+                    "assists": 1,
+                    "penalties": 1,
+                    "nationality": "France"
                 },
                 {
                     "player_name": "Ludovic Ajorque",
@@ -474,15 +483,6 @@
                     "assists": 2,
                     "penalties": 3,
                     "nationality": "Denmark"
-                },
-                {
-                    "player_name": "Abdallah Sima",
-                    "team_name": "Racing Club de Lens",
-                    "team_crest": "https://crests.football-data.org/546.png",
-                    "goals": 6,
-                    "assists": 1,
-                    "penalties": null,
-                    "nationality": "Senegal"
                 }
             ]
         },
