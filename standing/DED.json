@@ -50,6 +50,25 @@
         {
           "position": 2,
           "team": {
+            "id": 673,
+            "name": "SC Heerenveen",
+            "shortName": "Heerenveen",
+            "tla": "HEE",
+            "crest": "https://crests.football-data.org/673.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 10,
+          "draw": 3,
+          "lost": 3,
+          "points": 33,
+          "goalsFor": 34,
+          "goalsAgainst": 19,
+          "goalDifference": 15
+        },
+        {
+          "position": 3,
+          "team": {
             "id": 678,
             "name": "AFC Ajax",
             "shortName": "Ajax",
@@ -67,7 +86,7 @@
           "goalDifference": 24
         },
         {
-          "position": 3,
+          "position": 4,
           "team": {
             "id": 666,
             "name": "FC Twente '65",
@@ -84,25 +103,6 @@
           "goalsFor": 35,
           "goalsAgainst": 16,
           "goalDifference": 19
-        },
-        {
-          "position": 4,
-          "team": {
-            "id": 673,
-            "name": "SC Heerenveen",
-            "shortName": "Heerenveen",
-            "tla": "HEE",
-            "crest": "https://crests.football-data.org/673.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 9,
-          "draw": 3,
-          "lost": 3,
-          "points": 30,
-          "goalsFor": 31,
-          "goalsAgainst": 19,
-          "goalDifference": 12
         },
         {
           "position": 5,
@@ -151,18 +151,37 @@
             "tla": "SIT",
             "crest": "https://crests.football-data.org/1920.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 6,
           "draw": 6,
-          "lost": 3,
+          "lost": 4,
           "points": 24,
           "goalsFor": 22,
-          "goalsAgainst": 22,
-          "goalDifference": 0
+          "goalsAgainst": 23,
+          "goalDifference": -1
         },
         {
           "position": 8,
+          "team": {
+            "id": 670,
+            "name": "SBV Excelsior",
+            "shortName": "Excelsior",
+            "tla": "EXC",
+            "crest": "https://crests.football-data.org/670.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 6,
+          "draw": 2,
+          "lost": 7,
+          "points": 20,
+          "goalsFor": 22,
+          "goalsAgainst": 31,
+          "goalDifference": -9
+        },
+        {
+          "position": 9,
           "team": {
             "id": 718,
             "name": "Go Ahead Eagles",
@@ -170,18 +189,18 @@
             "tla": "GOA",
             "crest": "https://crests.football-data.org/718.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 5,
           "draw": 5,
-          "lost": 5,
+          "lost": 6,
           "points": 20,
           "goalsFor": 27,
-          "goalsAgainst": 34,
-          "goalDifference": -7
+          "goalsAgainst": 37,
+          "goalDifference": -10
         },
         {
-          "position": 9,
+          "position": 10,
           "team": {
             "id": 1909,
             "name": "SC Cambuur-Leeuwarden",
@@ -200,7 +219,26 @@
           "goalDifference": -2
         },
         {
-          "position": 10,
+          "position": 11,
+          "team": {
+            "id": 676,
+            "name": "FC Utrecht",
+            "shortName": "Utrecht",
+            "tla": "UTR",
+            "crest": "https://crests.football-data.org/676.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 5,
+          "draw": 3,
+          "lost": 8,
+          "points": 18,
+          "goalsFor": 28,
+          "goalsAgainst": 44,
+          "goalDifference": -16
+        },
+        {
+          "position": 12,
           "team": {
             "id": 677,
             "name": "FC Groningen",
@@ -219,7 +257,7 @@
           "goalDifference": -1
         },
         {
-          "position": 11,
+          "position": 13,
           "team": {
             "id": 1915,
             "name": "NEC",
@@ -238,7 +276,7 @@
           "goalDifference": -2
         },
         {
-          "position": 12,
+          "position": 14,
           "team": {
             "id": 684,
             "name": "PEC Zwolle",
@@ -246,53 +284,15 @@
             "tla": "ZWO",
             "crest": "https://crests.football-data.org/684.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 4,
           "draw": 5,
-          "lost": 6,
-          "points": 17,
-          "goalsFor": 17,
-          "goalsAgainst": 26,
-          "goalDifference": -9
-        },
-        {
-          "position": 13,
-          "team": {
-            "id": 670,
-            "name": "SBV Excelsior",
-            "shortName": "Excelsior",
-            "tla": "EXC",
-            "crest": "https://crests.football-data.org/670.png"
-          },
-          "playedGames": 14,
-          "form": null,
-          "won": 5,
-          "draw": 2,
           "lost": 7,
           "points": 17,
-          "goalsFor": 20,
-          "goalsAgainst": 31,
+          "goalsFor": 17,
+          "goalsAgainst": 28,
           "goalDifference": -11
-        },
-        {
-          "position": 14,
-          "team": {
-            "id": 676,
-            "name": "FC Utrecht",
-            "shortName": "Utrecht",
-            "tla": "UTR",
-            "crest": "https://crests.football-data.org/676.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 4,
-          "draw": 3,
-          "lost": 8,
-          "points": 15,
-          "goalsFor": 27,
-          "goalsAgainst": 44,
-          "goalDifference": -17
         },
         {
           "position": 15,
