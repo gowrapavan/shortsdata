@@ -50,43 +50,24 @@
         {
           "position": 2,
           "team": {
-            "id": 5,
-            "name": "FC Bayern München",
-            "shortName": "Bayern",
-            "tla": "FCB",
-            "crest": "https://crests.football-data.org/5.png"
-          },
-          "playedGames": 12,
-          "form": null,
-          "won": 7,
-          "draw": 5,
-          "lost": 0,
-          "points": 26,
-          "goalsFor": 31,
-          "goalsAgainst": 10,
-          "goalDifference": 21
-        },
-        {
-          "position": 3,
-          "team": {
             "id": 3,
             "name": "Bayer 04 Leverkusen",
             "shortName": "Leverkusen",
             "tla": "B04",
             "crest": "https://crests.football-data.org/3.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
-          "won": 8,
+          "won": 9,
           "draw": 1,
           "lost": 3,
-          "points": 25,
-          "goalsFor": 29,
+          "points": 28,
+          "goalsFor": 32,
           "goalsAgainst": 19,
-          "goalDifference": 10
+          "goalDifference": 13
         },
         {
-          "position": 4,
+          "position": 3,
           "team": {
             "id": 17,
             "name": "SC Freiburg",
@@ -94,15 +75,34 @@
             "tla": "SCF",
             "crest": "https://crests.football-data.org/17.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
-          "won": 7,
+          "won": 8,
           "draw": 3,
           "lost": 2,
-          "points": 24,
-          "goalsFor": 24,
+          "points": 27,
+          "goalsFor": 28,
+          "goalsAgainst": 14,
+          "goalDifference": 14
+        },
+        {
+          "position": 4,
+          "team": {
+            "id": 5,
+            "name": "FC Bayern München",
+            "shortName": "Bayern",
+            "tla": "FCB",
+            "crest": "https://crests.football-data.org/5.png"
+          },
+          "playedGames": 13,
+          "form": null,
+          "won": 7,
+          "draw": 5,
+          "lost": 1,
+          "points": 26,
+          "goalsFor": 32,
           "goalsAgainst": 13,
-          "goalDifference": 11
+          "goalDifference": 19
         },
         {
           "position": 5,
@@ -151,15 +151,15 @@
             "tla": "SVW",
             "crest": "https://crests.football-data.org/12.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 5,
           "draw": 4,
-          "lost": 3,
+          "lost": 4,
           "points": 19,
           "goalsFor": 25,
-          "goalsAgainst": 20,
-          "goalDifference": 5
+          "goalsAgainst": 23,
+          "goalDifference": 2
         },
         {
           "position": 8,
@@ -246,18 +246,37 @@
             "tla": "M05",
             "crest": "https://crests.football-data.org/15.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 5,
           "draw": 1,
-          "lost": 6,
+          "lost": 7,
           "points": 16,
-          "goalsFor": 24,
-          "goalsAgainst": 24,
-          "goalDifference": 0
+          "goalsFor": 25,
+          "goalsAgainst": 28,
+          "goalDifference": -3
         },
         {
           "position": 13,
+          "team": {
+            "id": 2,
+            "name": "TSG 1899 Hoffenheim",
+            "shortName": "Hoffenheim",
+            "tla": "TSG",
+            "crest": "https://crests.football-data.org/2.png"
+          },
+          "playedGames": 13,
+          "form": null,
+          "won": 5,
+          "draw": 1,
+          "lost": 7,
+          "points": 16,
+          "goalsFor": 20,
+          "goalsAgainst": 24,
+          "goalDifference": -4
+        },
+        {
+          "position": 14,
           "team": {
             "id": 7,
             "name": "Hamburger SV",
@@ -276,7 +295,7 @@
           "goalDifference": -15
         },
         {
-          "position": 14,
+          "position": 15,
           "team": {
             "id": 29,
             "name": "SC Paderborn 07",
@@ -293,25 +312,6 @@
           "goalsFor": 17,
           "goalsAgainst": 21,
           "goalDifference": -4
-        },
-        {
-          "position": 15,
-          "team": {
-            "id": 2,
-            "name": "TSG 1899 Hoffenheim",
-            "shortName": "Hoffenheim",
-            "tla": "TSG",
-            "crest": "https://crests.football-data.org/2.png"
-          },
-          "playedGames": 12,
-          "form": null,
-          "won": 4,
-          "draw": 1,
-          "lost": 7,
-          "points": 13,
-          "goalsFor": 17,
-          "goalsAgainst": 23,
-          "goalDifference": -6
         },
         {
           "position": 16,

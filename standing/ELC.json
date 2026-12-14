@@ -240,6 +240,25 @@
         {
           "position": 12,
           "team": {
+            "id": 68,
+            "name": "Norwich City FC",
+            "shortName": "Norwich",
+            "tla": "NOR",
+            "crest": "https://crests.football-data.org/68.png"
+          },
+          "playedGames": 21,
+          "form": null,
+          "won": 8,
+          "draw": 5,
+          "lost": 8,
+          "points": 29,
+          "goalsFor": 41,
+          "goalsAgainst": 32,
+          "goalDifference": 9
+        },
+        {
+          "position": 13,
+          "team": {
             "id": 404,
             "name": "Wrexham AFC",
             "shortName": "Wrexham",
@@ -257,7 +276,7 @@
           "goalDifference": 1
         },
         {
-          "position": 13,
+          "position": 14,
           "team": {
             "id": 325,
             "name": "Portsmouth FC",
@@ -276,7 +295,7 @@
           "goalDifference": 0
         },
         {
-          "position": 14,
+          "position": 15,
           "team": {
             "id": 59,
             "name": "Blackburn Rovers FC",
@@ -293,25 +312,6 @@
           "goalsFor": 29,
           "goalsAgainst": 31,
           "goalDifference": -2
-        },
-        {
-          "position": 15,
-          "team": {
-            "id": 68,
-            "name": "Norwich City FC",
-            "shortName": "Norwich",
-            "tla": "NOR",
-            "crest": "https://crests.football-data.org/68.png"
-          },
-          "playedGames": 20,
-          "form": null,
-          "won": 8,
-          "draw": 4,
-          "lost": 8,
-          "points": 28,
-          "goalsFor": 39,
-          "goalsAgainst": 30,
-          "goalDifference": 9
         },
         {
           "position": 16,
@@ -379,14 +379,14 @@
             "tla": "LIN",
             "crest": "https://crests.football-data.org/1126.png"
           },
-          "playedGames": 20,
+          "playedGames": 21,
           "form": null,
           "won": 5,
-          "draw": 4,
+          "draw": 5,
           "lost": 11,
-          "points": 19,
-          "goalsFor": 19,
-          "goalsAgainst": 34,
+          "points": 20,
+          "goalsFor": 21,
+          "goalsAgainst": 36,
           "goalDifference": -15
         },
         {
