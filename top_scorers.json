@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-13T20:29:32.704520Z",
+    "last_updated": "2026-12-14T23:41:30.980622Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -52,6 +52,15 @@
                     "nationality": "England"
                 },
                 {
+                    "player_name": "Oliver McBurnie",
+                    "team_name": "Hull City AFC",
+                    "team_crest": "https://crests.football-data.org/322.png",
+                    "goals": 7,
+                    "assists": 3,
+                    "penalties": 3,
+                    "nationality": "Scotland"
+                },
+                {
                     "player_name": "Marcus Tavernier",
                     "team_name": "AFC Bournemouth",
                     "team_crest": "https://crests.football-data.org/bournemouth.png",
@@ -84,15 +93,6 @@
                     "team_crest": "https://crests.football-data.org/58.png",
                     "goals": 6,
                     "assists": null,
-                    "penalties": null,
-                    "nationality": "Brazil"
-                },
-                {
-                    "player_name": "Evanilson",
-                    "team_name": "AFC Bournemouth",
-                    "team_crest": "https://crests.football-data.org/bournemouth.png",
-                    "goals": 6,
-                    "assists": 5,
                     "penalties": null,
                     "nationality": "Brazil"
                 }
@@ -162,7 +162,7 @@
                     "team_name": "RCD Espanyol de Barcelona",
                     "team_crest": "https://crests.football-data.org/80.png",
                     "goals": 8,
-                    "assists": null,
+                    "assists": 1,
                     "penalties": null,
                     "nationality": "Spain"
                 },
@@ -222,7 +222,7 @@
                     "player_name": "Nikola Krstović",
                     "team_name": "Atalanta BC",
                     "team_crest": "https://crests.football-data.org/102.png",
-                    "goals": 9,
+                    "goals": 10,
                     "assists": 2,
                     "penalties": null,
                     "nationality": "Montenegro"
