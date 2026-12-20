@@ -56,15 +56,15 @@
             "tla": "RMA",
             "crest": "https://crests.football-data.org/86.png"
           },
-          "playedGames": 17,
+          "playedGames": 18,
           "form": null,
-          "won": 13,
+          "won": 14,
           "draw": 1,
           "lost": 3,
-          "points": 40,
-          "goalsFor": 44,
+          "points": 43,
+          "goalsFor": 47,
           "goalsAgainst": 14,
-          "goalDifference": 30
+          "goalDifference": 33
         },
         {
           "position": 3,
@@ -75,15 +75,15 @@
             "tla": "ATL",
             "crest": "https://crests.football-data.org/78.png"
           },
-          "playedGames": 17,
+          "playedGames": 18,
           "form": null,
-          "won": 11,
+          "won": 12,
           "draw": 2,
           "lost": 4,
-          "points": 35,
-          "goalsFor": 37,
+          "points": 38,
+          "goalsFor": 39,
           "goalsAgainst": 22,
-          "goalDifference": 15
+          "goalDifference": 17
         },
         {
           "position": 4,
@@ -183,6 +183,25 @@
         {
           "position": 9,
           "team": {
+            "id": 263,
+            "name": "Deportivo Alavés",
+            "shortName": "Alavés",
+            "tla": "ALA",
+            "crest": "https://crests.football-data.org/263.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 6,
+          "draw": 6,
+          "lost": 5,
+          "points": 24,
+          "goalsFor": 27,
+          "goalsAgainst": 24,
+          "goalDifference": 3
+        },
+        {
+          "position": 10,
+          "team": {
             "id": 80,
             "name": "RCD Espanyol de Barcelona",
             "shortName": "Espanyol",
@@ -200,26 +219,26 @@
           "goalDifference": 2
         },
         {
-          "position": 10,
+          "position": 11,
           "team": {
-            "id": 263,
-            "name": "Deportivo Alavés",
-            "shortName": "Alavés",
-            "tla": "ALA",
-            "crest": "https://crests.football-data.org/263.png"
+            "id": 87,
+            "name": "Rayo Vallecano de Madrid",
+            "shortName": "Rayo Vallecano",
+            "tla": "RAY",
+            "crest": "https://crests.football-data.org/87.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
-          "won": 5,
-          "draw": 6,
-          "lost": 5,
+          "won": 6,
+          "draw": 3,
+          "lost": 8,
           "points": 21,
-          "goalsFor": 25,
-          "goalsAgainst": 24,
-          "goalDifference": 1
+          "goalsFor": 21,
+          "goalsAgainst": 32,
+          "goalDifference": -11
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 5335,
             "name": "Real Racing Club de Santander",
@@ -238,7 +257,7 @@
           "goalDifference": -15
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -246,18 +265,18 @@
             "tla": "DEP",
             "crest": "https://crests.football-data.org/560.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 4,
           "draw": 7,
-          "lost": 5,
+          "lost": 6,
           "points": 19,
           "goalsFor": 20,
-          "goalsAgainst": 24,
-          "goalDifference": -4
+          "goalsAgainst": 27,
+          "goalDifference": -7
         },
         {
-          "position": 13,
+          "position": 14,
           "team": {
             "id": 79,
             "name": "CA Osasuna",
@@ -274,25 +293,6 @@
           "goalsFor": 17,
           "goalsAgainst": 32,
           "goalDifference": -15
-        },
-        {
-          "position": 14,
-          "team": {
-            "id": 87,
-            "name": "Rayo Vallecano de Madrid",
-            "shortName": "Rayo Vallecano",
-            "tla": "RAY",
-            "crest": "https://crests.football-data.org/87.png"
-          },
-          "playedGames": 16,
-          "form": null,
-          "won": 5,
-          "draw": 3,
-          "lost": 8,
-          "points": 18,
-          "goalsFor": 18,
-          "goalsAgainst": 30,
-          "goalDifference": -12
         },
         {
           "position": 15,
@@ -316,24 +316,43 @@
         {
           "position": 16,
           "team": {
+            "id": 82,
+            "name": "Getafe CF",
+            "shortName": "Getafe",
+            "tla": "GET",
+            "crest": "https://crests.football-data.org/82.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "points": 16,
+          "goalsFor": 9,
+          "goalsAgainst": 26,
+          "goalDifference": -17
+        },
+        {
+          "position": 17,
+          "team": {
             "id": 558,
             "name": "RC Celta de Vigo",
             "shortName": "Celta",
             "tla": "CEL",
             "crest": "https://crests.football-data.org/558.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 2,
           "draw": 8,
-          "lost": 6,
+          "lost": 7,
           "points": 14,
           "goalsFor": 14,
-          "goalsAgainst": 19,
-          "goalDifference": -5
+          "goalsAgainst": 21,
+          "goalDifference": -7
         },
         {
-          "position": 17,
+          "position": 18,
           "team": {
             "id": 88,
             "name": "Levante UD",
@@ -341,34 +360,15 @@
             "tla": "LEV",
             "crest": "https://crests.football-data.org/88.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 2,
           "draw": 7,
-          "lost": 7,
+          "lost": 8,
           "points": 13,
           "goalsFor": 22,
-          "goalsAgainst": 30,
-          "goalDifference": -8
-        },
-        {
-          "position": 18,
-          "team": {
-            "id": 82,
-            "name": "Getafe CF",
-            "shortName": "Getafe",
-            "tla": "GET",
-            "crest": "https://crests.football-data.org/82.png"
-          },
-          "playedGames": 16,
-          "form": null,
-          "won": 3,
-          "draw": 4,
-          "lost": 9,
-          "points": 13,
-          "goalsFor": 8,
-          "goalsAgainst": 26,
-          "goalDifference": -18
+          "goalsAgainst": 31,
+          "goalDifference": -9
         },
         {
           "position": 19,
@@ -379,15 +379,15 @@
             "tla": "ELC",
             "crest": "https://crests.football-data.org/285.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 2,
           "draw": 6,
-          "lost": 8,
+          "lost": 9,
           "points": 12,
           "goalsFor": 17,
-          "goalsAgainst": 26,
-          "goalDifference": -9
+          "goalsAgainst": 28,
+          "goalDifference": -11
         },
         {
           "position": 20,
@@ -398,15 +398,15 @@
             "tla": "MAL",
             "crest": "https://crests.football-data.org/84.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 0,
           "draw": 5,
-          "lost": 11,
+          "lost": 12,
           "points": 5,
-          "goalsFor": 13,
-          "goalsAgainst": 40,
-          "goalDifference": -27
+          "goalsFor": 15,
+          "goalsAgainst": 43,
+          "goalDifference": -28
         }
       ]
     }

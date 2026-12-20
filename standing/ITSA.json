@@ -170,15 +170,15 @@
             "tla": "BOL",
             "crest": "https://crests.football-data.org/103.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
-          "won": 6,
+          "won": 7,
           "draw": 4,
           "lost": 5,
-          "points": 22,
-          "goalsFor": 19,
-          "goalsAgainst": 17,
-          "goalDifference": 2
+          "points": 25,
+          "goalsFor": 22,
+          "goalsAgainst": 18,
+          "goalDifference": 4
         },
         {
           "position": 9,
@@ -189,14 +189,14 @@
             "tla": "ATA",
             "crest": "https://crests.football-data.org/102.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 5,
-          "points": 22,
-          "goalsFor": 28,
-          "goalsAgainst": 27,
+          "points": 23,
+          "goalsFor": 30,
+          "goalsAgainst": 29,
           "goalDifference": 1
         },
         {
@@ -208,56 +208,18 @@
             "tla": "NAP",
             "crest": "https://crests.football-data.org/113.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 5,
-          "draw": 5,
+          "draw": 6,
           "lost": 5,
-          "points": 20,
-          "goalsFor": 20,
-          "goalsAgainst": 16,
+          "points": 21,
+          "goalsFor": 22,
+          "goalsAgainst": 18,
           "goalDifference": 4
         },
         {
           "position": 11,
-          "team": {
-            "id": 107,
-            "name": "Genoa CFC",
-            "shortName": "Genoa",
-            "tla": "GEN",
-            "crest": "https://crests.football-data.org/107.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 5,
-          "draw": 2,
-          "lost": 8,
-          "points": 17,
-          "goalsFor": 15,
-          "goalsAgainst": 25,
-          "goalDifference": -10
-        },
-        {
-          "position": 12,
-          "team": {
-            "id": 104,
-            "name": "Cagliari Calcio",
-            "shortName": "Cagliari",
-            "tla": "CAG",
-            "crest": "https://crests.football-data.org/104.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 5,
-          "draw": 2,
-          "lost": 8,
-          "points": 17,
-          "goalsFor": 11,
-          "goalsAgainst": 21,
-          "goalDifference": -10
-        },
-        {
-          "position": 13,
           "team": {
             "id": 586,
             "name": "Torino FC",
@@ -265,18 +227,18 @@
             "tla": "TOR",
             "crest": "https://crests.football-data.org/586.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
-          "won": 4,
+          "won": 5,
           "draw": 4,
           "lost": 7,
-          "points": 16,
-          "goalsFor": 21,
+          "points": 19,
+          "goalsFor": 22,
           "goalsAgainst": 25,
-          "goalDifference": -4
+          "goalDifference": -3
         },
         {
-          "position": 14,
+          "position": 12,
           "team": {
             "id": 5911,
             "name": "AC Monza",
@@ -284,15 +246,53 @@
             "tla": "MON",
             "crest": "https://crests.football-data.org/5911.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
-          "won": 5,
+          "won": 6,
           "draw": 1,
           "lost": 9,
-          "points": 16,
-          "goalsFor": 24,
-          "goalsAgainst": 30,
-          "goalDifference": -6
+          "points": 19,
+          "goalsFor": 26,
+          "goalsAgainst": 31,
+          "goalDifference": -5
+        },
+        {
+          "position": 13,
+          "team": {
+            "id": 104,
+            "name": "Cagliari Calcio",
+            "shortName": "Cagliari",
+            "tla": "CAG",
+            "crest": "https://crests.football-data.org/104.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 5,
+          "draw": 2,
+          "lost": 9,
+          "points": 17,
+          "goalsFor": 11,
+          "goalsAgainst": 22,
+          "goalDifference": -11
+        },
+        {
+          "position": 14,
+          "team": {
+            "id": 107,
+            "name": "Genoa CFC",
+            "shortName": "Genoa",
+            "tla": "GEN",
+            "crest": "https://crests.football-data.org/107.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 5,
+          "draw": 2,
+          "lost": 9,
+          "points": 17,
+          "goalsFor": 15,
+          "goalsAgainst": 27,
+          "goalDifference": -12
         },
         {
           "position": 15,
@@ -341,18 +341,37 @@
             "tla": "FIO",
             "crest": "https://crests.football-data.org/99.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 3,
           "draw": 3,
-          "lost": 9,
+          "lost": 10,
           "points": 12,
-          "goalsFor": 20,
-          "goalsAgainst": 31,
-          "goalDifference": -11
+          "goalsFor": 21,
+          "goalsAgainst": 34,
+          "goalDifference": -13
         },
         {
           "position": 18,
+          "team": {
+            "id": 115,
+            "name": "Udinese Calcio",
+            "shortName": "Udinese",
+            "tla": "UDI",
+            "crest": "https://crests.football-data.org/115.png"
+          },
+          "playedGames": 16,
+          "form": null,
+          "won": 3,
+          "draw": 3,
+          "lost": 10,
+          "points": 12,
+          "goalsFor": 18,
+          "goalsAgainst": 33,
+          "goalDifference": -15
+        },
+        {
+          "position": 19,
           "team": {
             "id": 454,
             "name": "Venezia FC",
@@ -360,18 +379,18 @@
             "tla": "VEN",
             "crest": "https://crests.football-data.org/454.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 3,
           "draw": 2,
-          "lost": 10,
+          "lost": 11,
           "points": 11,
-          "goalsFor": 10,
-          "goalsAgainst": 26,
-          "goalDifference": -16
+          "goalsFor": 11,
+          "goalsAgainst": 28,
+          "goalDifference": -17
         },
         {
-          "position": 19,
+          "position": 20,
           "team": {
             "id": 112,
             "name": "Parma Calcio 1913",
@@ -388,25 +407,6 @@
           "goalsFor": 12,
           "goalsAgainst": 30,
           "goalDifference": -18
-        },
-        {
-          "position": 20,
-          "team": {
-            "id": 115,
-            "name": "Udinese Calcio",
-            "shortName": "Udinese",
-            "tla": "UDI",
-            "crest": "https://crests.football-data.org/115.png"
-          },
-          "playedGames": 15,
-          "form": null,
-          "won": 2,
-          "draw": 3,
-          "lost": 10,
-          "points": 9,
-          "goalsFor": 16,
-          "goalsAgainst": 33,
-          "goalDifference": -17
         }
       ]
     }
