@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-21T13:40:08.902825Z",
+    "last_updated": "2026-12-22T13:02:53.478290Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -41,6 +41,15 @@
                     "assists": 3,
                     "penalties": 1,
                     "nationality": "England"
+                },
+                {
+                    "player_name": "Alysson",
+                    "team_name": "Aston Villa FC",
+                    "team_crest": "https://crests.football-data.org/58.png",
+                    "goals": 8,
+                    "assists": null,
+                    "penalties": null,
+                    "nationality": "Brazil"
                 },
                 {
                     "player_name": "Thierno Barry",
@@ -86,15 +95,6 @@
                     "assists": 1,
                     "penalties": 1,
                     "nationality": "Germany"
-                },
-                {
-                    "player_name": "Marcus Tavernier",
-                    "team_name": "AFC Bournemouth",
-                    "team_crest": "https://crests.football-data.org/bournemouth.png",
-                    "goals": 6,
-                    "assists": 1,
-                    "penalties": null,
-                    "nationality": "England"
                 }
             ]
         },
