@@ -94,15 +94,15 @@
             "tla": "BET",
             "crest": "https://crests.football-data.org/90.png"
           },
-          "playedGames": 16,
+          "playedGames": 17,
           "form": null,
           "won": 9,
           "draw": 4,
-          "lost": 3,
+          "lost": 4,
           "points": 31,
-          "goalsFor": 28,
-          "goalsAgainst": 23,
-          "goalDifference": 5
+          "goalsFor": 29,
+          "goalsAgainst": 25,
+          "goalDifference": 4
         },
         {
           "position": 5,
@@ -126,6 +126,25 @@
         {
           "position": 6,
           "team": {
+            "id": 77,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH",
+            "crest": "https://crests.football-data.org/77.png"
+          },
+          "playedGames": 17,
+          "form": null,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "points": 27,
+          "goalsFor": 28,
+          "goalsAgainst": 18,
+          "goalDifference": 10
+        },
+        {
+          "position": 7,
+          "team": {
             "id": 94,
             "name": "Villarreal CF",
             "shortName": "Villarreal",
@@ -143,7 +162,7 @@
           "goalDifference": 8
         },
         {
-          "position": 7,
+          "position": 8,
           "team": {
             "id": 92,
             "name": "Real Sociedad de Fútbol",
@@ -160,25 +179,6 @@
           "goalsFor": 28,
           "goalsAgainst": 37,
           "goalDifference": -9
-        },
-        {
-          "position": 8,
-          "team": {
-            "id": 77,
-            "name": "Athletic Club",
-            "shortName": "Athletic",
-            "tla": "ATH",
-            "crest": "https://crests.football-data.org/77.png"
-          },
-          "playedGames": 16,
-          "form": null,
-          "won": 6,
-          "draw": 6,
-          "lost": 4,
-          "points": 24,
-          "goalsFor": 26,
-          "goalsAgainst": 17,
-          "goalDifference": 9
         },
         {
           "position": 9,
