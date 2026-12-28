@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-27T12:14:00.694647Z",
+    "last_updated": "2026-12-28T14:57:16.036807Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -34,6 +34,15 @@
                     "nationality": "England"
                 },
                 {
+                    "player_name": "João Pedro",
+                    "team_name": "Chelsea FC",
+                    "team_crest": "https://crests.football-data.org/61.png",
+                    "goals": 8,
+                    "assists": 3,
+                    "penalties": null,
+                    "nationality": "Brazil"
+                },
+                {
                     "player_name": "Harvey Barnes",
                     "team_name": "Newcastle United FC",
                     "team_crest": "https://crests.football-data.org/67.png",
@@ -50,6 +59,15 @@
                     "assists": null,
                     "penalties": null,
                     "nationality": "Brazil"
+                },
+                {
+                    "player_name": "Kai Havertz",
+                    "team_name": "Arsenal FC",
+                    "team_crest": "https://crests.football-data.org/57.png",
+                    "goals": 7,
+                    "assists": 1,
+                    "penalties": 1,
+                    "nationality": "Germany"
                 },
                 {
                     "player_name": "Thierno Barry",
@@ -74,27 +92,9 @@
                     "team_name": "Manchester United FC",
                     "team_crest": "https://crests.football-data.org/66.png",
                     "goals": 7,
-                    "assists": 4,
+                    "assists": 5,
                     "penalties": 3,
                     "nationality": "Portugal"
-                },
-                {
-                    "player_name": "Oliver McBurnie",
-                    "team_name": "Hull City AFC",
-                    "team_crest": "https://crests.football-data.org/322.png",
-                    "goals": 7,
-                    "assists": 3,
-                    "penalties": 3,
-                    "nationality": "Scotland"
-                },
-                {
-                    "player_name": "Kai Havertz",
-                    "team_name": "Arsenal FC",
-                    "team_crest": "https://crests.football-data.org/57.png",
-                    "goals": 6,
-                    "assists": 1,
-                    "penalties": 1,
-                    "nationality": "Germany"
                 }
             ]
         },
