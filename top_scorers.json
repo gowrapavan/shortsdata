@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-30T13:16:37.835802Z",
+    "last_updated": "2026-12-31T13:34:21.230052Z",
     "leagues": {
         "PL": {
             "competition": "Premier League",
@@ -25,6 +25,15 @@
                     "nationality": "England"
                 },
                 {
+                    "player_name": "Harvey Barnes",
+                    "team_name": "Newcastle United FC",
+                    "team_crest": "https://crests.football-data.org/67.png",
+                    "goals": 10,
+                    "assists": 3,
+                    "penalties": 1,
+                    "nationality": "England"
+                },
+                {
                     "player_name": "Nicolas Jackson",
                     "team_name": "Aston Villa FC",
                     "team_crest": "https://crests.football-data.org/58.png",
@@ -37,19 +46,19 @@
                     "player_name": "João Pedro",
                     "team_name": "Chelsea FC",
                     "team_crest": "https://crests.football-data.org/61.png",
-                    "goals": 8,
+                    "goals": 9,
                     "assists": 3,
                     "penalties": null,
                     "nationality": "Brazil"
                 },
                 {
-                    "player_name": "Harvey Barnes",
-                    "team_name": "Newcastle United FC",
-                    "team_crest": "https://crests.football-data.org/67.png",
+                    "player_name": "Bruno Fernandes",
+                    "team_name": "Manchester United FC",
+                    "team_crest": "https://crests.football-data.org/66.png",
                     "goals": 8,
-                    "assists": 3,
-                    "penalties": 1,
-                    "nationality": "England"
+                    "assists": 5,
+                    "penalties": 3,
+                    "nationality": "Portugal"
                 },
                 {
                     "player_name": "Alysson",
@@ -65,7 +74,7 @@
                     "team_name": "Arsenal FC",
                     "team_crest": "https://crests.football-data.org/57.png",
                     "goals": 7,
-                    "assists": 1,
+                    "assists": 2,
                     "penalties": 1,
                     "nationality": "Germany"
                 },
@@ -79,22 +88,13 @@
                     "nationality": "France"
                 },
                 {
-                    "player_name": "Alexander Isak",
-                    "team_name": "Liverpool FC",
-                    "team_crest": "https://crests.football-data.org/64.png",
+                    "player_name": "Morgan Rogers",
+                    "team_name": "Chelsea FC",
+                    "team_crest": "https://crests.football-data.org/61.png",
                     "goals": 7,
-                    "assists": null,
+                    "assists": 4,
                     "penalties": null,
-                    "nationality": "Sweden"
-                },
-                {
-                    "player_name": "Bruno Fernandes",
-                    "team_name": "Manchester United FC",
-                    "team_crest": "https://crests.football-data.org/66.png",
-                    "goals": 7,
-                    "assists": 5,
-                    "penalties": 3,
-                    "nationality": "Portugal"
+                    "nationality": "England"
                 }
             ]
         },
